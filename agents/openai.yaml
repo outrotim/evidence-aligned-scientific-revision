@@ -1,0 +1,4 @@
+interface:
+  display_name: "证据对齐型科研文本修订"
+  short_description: "核验中文科研表达来源、证据强度、领域惯用性并生成正向精准修订"
+  default_prompt: "Use $evidence-aligned-scientific-revision to audit and revise this scientific text while preserving positive, evidence-matched claims."
